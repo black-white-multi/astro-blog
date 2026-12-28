@@ -68,7 +68,11 @@ ossutil cp DefaultPackage/ oss://korax-oss-hk/Brawl/IOS/v1.0.0.5 --exclude "*.me
 win上传
 
 ```sh
+
 ossutil cp D:\KoraxTD\Unity\Assets\StreamingAssets\Bundles\DefaultPackage oss://korax-oss-hk/Brawl/IOS/v1.0.0.5 --exclude "*.meta" -r -u
+
+# 安卓
+ossutil cp D:\KoraxTD\Unity\Assets\StreamingAssets\Bundles\DefaultPackage oss://korax-oss-hk/Braw/Android/v1.0.0.8 --exclude "*.meta" -r -u
 ```
 
 删除

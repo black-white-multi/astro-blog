@@ -73,6 +73,10 @@ ossutil cp D:\koraxsoul\Unity\Assets\StreamingAssets\Bundles\DefaultPackage oss:
 
 # 安卓
 ossutil cp D:\koraxsoul\Unity\Assets\StreamingAssets\Bundles\DefaultPackage oss://korax-oss-hk/Brawl/Android/v1.0.0.8 --exclude "*.meta" -r -u
+
+# google play 打包
+cd D:\koraxsoul
+powershell -NoProfile -ExecutionPolicy Bypass -File Tools/BuildAndroidPlay.ps1
 ```
 
 删除
